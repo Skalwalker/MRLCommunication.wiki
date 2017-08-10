@@ -1,4 +1,4 @@
-To passersby and users of the system, this Wiki is intended to be a basic Tutorial for its understanding. The pages are sorted in order of learning. More tutorial's can be found on [Matheus Portela's](https://github.com/matheusportela/Multiagent-RL/wiki) repository. Please, before getting to work read at least section 5.
+To passersby and users, this wiki is intended to be a basic tutorial for the system understanding. The pages are sorted in order of learning. More tutorial's can be found on [Matheus Portela's](https://github.com/matheusportela/Multiagent-RL/wiki) repository. Please, before getting to work read at least section 5.
 
 **Enjoy & Contribute**
 
