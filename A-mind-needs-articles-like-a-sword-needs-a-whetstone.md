@@ -1,13 +1,17 @@
-# Papers about the system
+This page provides a simple list of articles and is intended to be a starter for people who don't know much or doesn't have any knowledge in Multiagents Systems, Artificial Intelligence, Communication in MAS, Probabilistic Robots and Machine Learning. Although there are some suggestions in this page, this might not be enough depending on your purpose. It is highly recommended that, if you want to use the system provided in this repository, read at least the papers about it.
+
+# References about the system
 
 - Portela, Matheus V. “Seleção de comportamentos em múltiplos agentes autônomos com aprendizagem por reforço em ambientes estocásticos.” (2015). Trabalho de Graduação – Universidade de Brasília. Faculdade de Tecnologia.
 
 - Portela, Matheus V. and Ramos, Guilherme N. “State estimation and reinforcement learning for behavior selection in stochastic multiagent systems.” SBC – Proceedings of SBGames 2015 | ISSN: 2179-2259
 
+-  Nobre, Renato. A., Ramos, Guilherme. N. - “Implementação de Comunicação entre Agentes Autônomos para Aprendizagem de Comportamentos Colaborativos.”
+
 - Cesarino, Pedro S. “Implementação de Agente Racional Autônomo para Aprendizagem de Comportamentos Colaborativos.” [Available at Github](https://github.com/PedroSaman/Multiagent-RL)
 
 
-# Papers about Multiagent Systems
+# References about Multiagent Systems
 
 - Stone, Peter and Veloso, Manuela. “Multiagent systems: A survey from a machine learning perspective.” Autonomous Robots 8.3 (2000): 345-383.
 
@@ -17,7 +21,7 @@
 
 - Arai, Tamio, and Pagello, Enrico, and Parker, Lynne E. “Editorial: Advances in multi-robot systems.” IEEE Transactions on robotics and automation 18.5 (2002): 655-661
 
-# Papers about Probabilistic Robotics and Bayesian Programming 
+# References about Probabilistic Robotics and Bayesian Programming 
 
 - Thrun, Sebastian and Burgard, Wolfram and Fox, Dieter. “Probabilistic Robotics.” [S.l.]: MIT press, 2005.
 
@@ -27,7 +31,7 @@
 
 - Lebeltel, Olivier, and Bessière, Pierre, and Diard, Julien, and Mazer, Emmanuel. “Bayesian robot programming.” Autonomous Robots 16.1 (2004): 49-79.
 
-# Papers about Artificial Intelligence and Reinforcement Learning
+# References about Artificial Intelligence and Reinforcement Learning
 
 - Russell, Stuart and Norvig, Peter “Artificial Intelligence: A modern approach.” Artificial Intelligence. Prentice-Hall, Englewood Cliffs 25 (1995): 27.
 
@@ -35,7 +39,7 @@
 
 - Mataric, MajaJ. “Reinforcementlearninginthemulti-robotdomain.” Autonomous Robots 4.1 (1997): 73-83.
 
-# Papers about Communication on MAS
+# References about Communication on MAS
 
 - Balch, Tucker and Arkin, Ronald C. “Communication in reactive multi- agent robotic systems.” Autonomous robots 1.1 (1994): 27-52.
 
